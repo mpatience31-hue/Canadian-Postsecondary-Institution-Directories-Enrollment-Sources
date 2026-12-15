@@ -1,17 +1,17 @@
-Week 1 – Canadian Institution Data
+# Week 1 – Canadian Institution Data
 
-Project Overview
+## Project Overview
 
-Project: Canadian Postsecondary Institution Directories and Enrollment Sources
+## Project: Canadian Postsecondary Institution Directories and Enrollment Sources
 Internship: Swatcloud / NexGenKlick – College Outreach Analytics
 Role: Intern 2 – Canadian Institution Data
 Program: Data Analytics and Artificial Intelligence – Herzing College
 
-1. Objective
+## 1. Objective
 
 The objective of Week 1 was to identify authoritative Canadian postsecondary institution directories, provincial and territorial registries, and Statistics Canada enrollment sources. The work also involved exploring a practice dataset and conducting preliminary data-quality checks.
 
-2. Work Completed
+## 2. Work Completed
 
 •	Identified Statistics Canada postsecondary enrollment tables and relevant provincial and territorial education department websites.
 •	Prepared a Canadian institution source map to guide future data validation and collection.
@@ -22,7 +22,7 @@ The objective of Week 1 was to identify authoritative Canadian postsecondary ins
 •	Prepared provincial summary tables and exported cleaned and summarized datasets.
 •	Developed an initial analytics dashboard concept.
 
-3. Data Sources Identified
+## 3. Data Sources Identified
 
 •	Statistics Canada Table 37-10-0277-01.
 •	Statistics Canada Table 37-10-0086-01.
@@ -31,7 +31,7 @@ The objective of Week 1 was to identify authoritative Canadian postsecondary ins
 •	Official institution directory and registry starting points.
 These sources are documented for further review and validation. Their inclusion in the source map does not mean that all records have been extracted or integrated.
 
-4. Initial Dataset and Quality Checks
+## 4. Initial Dataset and Quality Checks
 
 Metric	Result
 Canadian practice records	300
@@ -41,12 +41,12 @@ Missing values	0
 Jurisdictions represented	6
 Missing jurisdictions	7
 
-5. Data Limitations
+## 5. Data Limitations
 
 Important: The 300 institution records are simulated practice data. Institution names and associated records must not be interpreted as verified real-world Canadian institutions.
 The source map is an initial discovery document. Further work is required to validate official institution records, extract available enrollment information, confirm source coverage, and document missing jurisdictions.
 
-6. Tools and Technologies
+## 6. Tools and Technologies
 
 •	Python
 •	Pandas
@@ -55,7 +55,7 @@ The source map is an initial discovery document. Further work is required to val
 •	Jupyter Notebook
 •	CSV data files
 
-7. Week 1 Deliverables
+## 7. Week 1 Deliverables
 
 •	Intern2_Canadian_Institution_Data.ipynb – Jupyter Notebook.
 •	Intern2_Canadian_Institution_Data.html – HTML export.
@@ -63,7 +63,7 @@ The source map is an initial discovery document. Further work is required to val
 •	canadian_institution_summary.csv – Provincial and institution-type summary.
 •	canadian_institutions_clean.csv – Cleaned Canadian practice dataset.
 
-8. Next Steps
+## 8. Next Steps
 
 •	Review and validate specific provincial and territorial institution registries.
 •	Examine Statistics Canada table dimensions, reporting periods, and methodology.
